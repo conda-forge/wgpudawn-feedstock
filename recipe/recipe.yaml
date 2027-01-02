@@ -12,7 +12,7 @@ source:
   sha256: b19f4ff3c2e036f10bde9cb989b4079d39c734927b35b2b83d4e8dadf8e3a42e
 
 build:
-  number: 0
+  number: 1
   # The cffi extension uses the limited API, so one build per platform covers
   # all supported Python versions.
   skip: not (match(python, python_min ~ ".*") and is_abi3)
