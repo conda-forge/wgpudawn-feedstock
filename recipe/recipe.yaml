@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.33.0.1"
+  version: "0.33.0.3"
 
 package:
   name: wgpudawn
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wgpudawn/wgpudawn-${{ version }}.tar.gz
-  sha256: b19f4ff3c2e036f10bde9cb989b4079d39c734927b35b2b83d4e8dadf8e3a42e
+  sha256: 2fc67601b52333404d0ec5a095f899f996f5ba469b3cc49391060278811a87d7
 
 build:
-  number: 1
+  number: 0
   # The cffi extension uses the limited API, so one build per platform covers
   # all supported Python versions.
   skip: not (match(python, python_min ~ ".*") and is_abi3)
